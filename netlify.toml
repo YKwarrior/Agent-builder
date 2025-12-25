@@ -1,0 +1,11 @@
+runtime = "nodejs18.x"
+
+[build]
+  command = "cd frontend && npm install && npm run build"
+  functions = "frontend/dist"
+  publish = "frontend/dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
